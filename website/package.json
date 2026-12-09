@@ -16,7 +16,7 @@
   "dependencies": {
     "@astrojs/check": "0.9.12",
     "@astrojs/starlight": "0.43.2",
-    "astro": "7.4.13",
+    "astro": "7.4.14",
     "sharp": "0.35.6",
     "typescript": "6.0.3"
   },
