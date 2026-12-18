@@ -11,7 +11,7 @@ head:
           content: '2026-12-17'
 ---
 
-**Published:** 2026-12-17
+**Veröffentlicht:** 2026-12-17
 
 Microsoft hat TypeScript 7.1 am 17. Dezember 2026 als stabile Version veröffentlicht. Installation:
 
