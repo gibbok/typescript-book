@@ -11,7 +11,7 @@ head:
           content: '2026-12-17'
 ---
 
-**Published:** 2026-12-17
+**Đăng ngày:** 2026-12-17
 
 Microsoft phát hành TypeScript 7.1 bản ổn định ngày 17 tháng 12 năm 2026. Cài đặt bằng:
 
