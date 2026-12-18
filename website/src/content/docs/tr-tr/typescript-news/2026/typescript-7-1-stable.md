@@ -11,7 +11,7 @@ head:
           content: '2026-12-17'
 ---
 
-**Published:** 2026-12-17
+**Yayımlandı:** 2026-12-17
 
 Microsoft, TypeScript 7.1'in kararlı sürümünü 17 Aralık 2026'da yayımladı. Kurulum:
 
