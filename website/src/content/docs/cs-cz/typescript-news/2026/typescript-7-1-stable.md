@@ -11,7 +11,7 @@ head:
           content: '2026-12-17'
 ---
 
-**Published:** 2026-12-17
+**Publikováno:** 2026-12-17
 
 Microsoft vydal stabilní TypeScript 7.1 dne 17. prosince 2026. Instalace:
 
