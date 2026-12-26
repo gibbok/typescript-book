@@ -68,7 +68,7 @@ sidebar:
     - [number](../primitive-types/#number)
     - [bigint](../primitive-types/#bigint)
     - [symbol](../primitive-types/#symbol)
-    - [null and undefined](../primitive-types/#null-and-undefined)
+    - [null 和 undefined](../primitive-types/#null-和-undefined)
     - [Array](../primitive-types/#array)
     - [any](../primitive-types/#any)
   - [类型注释](../type-annotations/)

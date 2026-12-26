@@ -158,7 +158,7 @@ Plus 版在全球亚马逊平台提供英文版和意大利文版。[了解 Plus
     - [number](#number)
     - [bigint](#bigint)
     - [symbol](#symbol)
-    - [null and undefined](#null-and-undefined)
+    - [null 和 undefined](#null-和-undefined)
     - [Array](#array)
     - [any](#any)
   - [类型注释](#类型注释)
@@ -1652,7 +1652,7 @@ console.log(obj[a]); // 123
 console.log(obj[b]); // 456
 ```
 
-### null and undefined
+### null 和 undefined
 
 `null`和 `undefined` 类型都表示没有值或不存在任何值。
 

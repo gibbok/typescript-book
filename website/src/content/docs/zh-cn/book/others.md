@@ -354,11 +354,16 @@ tsc --watch
 
 ### 非空断言操作符
 
-此断言是使用后缀表达式!运算符应用的，它告诉 TypeScript 值不能为 null 或未定义。
+在表达式后加上非空断言操作符 `!`，可以让 TypeScript 在类型检查时从该表达式的类型中排除 `null` 和 `undefined`。它不会在运行时检查该值。
 
 ```typescript
-let x: null | number;
-let y = x!; // number
+type Person = {
+    name: string;
+};
+
+const printName = (person?: Person) => {
+    console.log(`Name is ${person!.name}`);
+};
 ```
 
 ### 默认声明
@@ -413,9 +418,9 @@ console.log(baz2); // 0
 模板字符串类型允许在类型级别操作字符串值并基于现有字符串生成新的字符串类型。它们对于从基于字符串的操作创建更具表现力和更精确的类型非常有用。
 
 ```typescript
-type Department = 'enginnering' | 'hr';
+type Department = 'engineering' | 'hr';
 type Language = 'english' | 'spanish';
-type Id = `${Department}-${Language}-id`; // "enginnering-english-id" | "enginnering-spanish-id" | "hr-english-id" | "hr-spanish-id"
+type Id = `${Department}-${Language}-id`; // "engineering-english-id" | "engineering-spanish-id" | "hr-english-id" | "hr-spanish-id"
 ```
 
 ### 函数重载

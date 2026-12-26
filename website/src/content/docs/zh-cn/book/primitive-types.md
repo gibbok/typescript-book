@@ -61,13 +61,24 @@ const y: bigint = 9007199254740991n;
 
 ### symbol
 
-JavaScript 有一个原始函数 Symbol()，它创建一个全局唯一的引用。
+每次调用 `Symbol()` 都会创建一个唯一的 `symbol` 值。用这些值作为对象的属性键可以避免命名冲突。
 
 ```typescript
-let sym = Symbol('x'); // symbol 类型
+type Obj = {
+    [sym: symbol]: number;
+};
+
+const a = Symbol('a');
+const b = Symbol('b');
+let obj: Obj = {};
+obj[a] = 123;
+obj[b] = 456;
+
+console.log(obj[a]); // 123
+console.log(obj[b]); // 456
 ```
 
-### null and undefined
+### null 和 undefined
 
 `null`和 `undefined` 类型都表示没有值或不存在任何值。
 
